@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HairCare Hub</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body style="min-height:100vh; display:flex; flex-direction:column;">
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="dot"></span> HairCare Hub
+      </a>
+      <nav class="links" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div id="siteNav" class="links-inner" role="menu">
+          <a class="nav-link" href="#" data-section="hero" role="menuitem">Home</a>
+          <a class="nav-link" href="#" data-section="test" role="menuitem">Porosity Test</a>
+          <a class="nav-link" href="#" data-section="ingredient" role="menuitem">Ingredient Check</a>
+          <a class="nav-link" href="#" data-section="planner" role="menuitem">Routine Planner</a>
+          <a class="nav-link" href="#" data-section="remedies" role="menuitem">Home Remedies</a>
+        </div>
+        </nav>
+    </div>
+  </header>
+
+  <main id="top" style="flex:1 0 auto; display:flex; flex-direction:column;">
+    <section class="hero" id="hero" style="min-height:520px; display:flex; align-items:center; position:relative;">
+      <div class="container" style="display:flex; align-items:center; gap:32px; z-index:2;">
+        <div style="flex:1; max-width:640px; color:var(--color-white);">
+          <h1 style="font-size:48px; line-height:1.05; margin:0 0 12px; font-weight:900;">Discover Your Hair's <span style="color:#5b49ff;">Unique</span> Porosity</h1>
+          <p style="font-size:18px; margin:0 0 22px; color:rgba(3, 75, 85, 0.95);">Get personalized haircare recommendations based on your hair's porosity type. Transform your hair routine with science-backed guidance tailored just for you.</p>
+          <div style="display:flex; gap:14px; align-items:center; justify-content:center; margin-top:22px;">
+            <div style="position:relative; display:inline-block;">
+              <button id="getStartedBtn" class="cta" type="button" aria-expanded="false" aria-controls="getStartedPanel" style="font-size:16px; padding:12px 24px;">Get Started</button>
+              <div id="getStartedPanel" role="menu" aria-hidden="true" style="position:absolute; left:50%; transform:translateX(-50%); top:56px; background: linear-gradient(120deg, #fdbbd1 0%, #b2fafa 100%); border:1px solid var(--border); border-radius:12px; padding:10px; box-shadow:0 8px 30px rgba(0,0,0,0.08); display:none; min-width:220px; z-index:60;">
+                <button id="panelLearnBtn" class="btn btn-ghost" role="menuitem" style="display:block; width:100%; text-align:left; margin-bottom:8px">Learn About Porosity</button>
+                <button id="panelTestBtn" class="btn btn-primary" role="menuitem" style="display:block; width:100%; text-align:left">Take Porosity Test</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="flex:0 0 420px; display:flex; align-items:center; justify-content:center;">
+          <div style="width:360px; height:260px; border-radius:18px; background:var(--color-surface); padding:10px; box-shadow: 0 18px 50px rgba(19,52,59,0.18); border:6px solid rgba(255,255,255,0.9); display:flex; align-items:center; justify-content:center;">
+            <img src="h1.jpg" alt="Portrait" style="width:100%; height:100%; object-fit:cover; border-radius:12px; display:block;" />
+          </div>
+        </div>
+      </div>
+  <div style="position:absolute; inset:0; background: linear-gradient(120deg, #fdbbd1 0%, #b2fafa 100%); z-index:1; filter: saturate(1.02);"></div>
+  <div style="position:absolute; inset:0; background: radial-gradient(800px 400px at 10% 30%, rgba(255,255,255,0.04), transparent 20%), radial-gradient(700px 350px at 90% 70%, rgba(0,0,0,0.06), transparent 20%); z-index:1; mix-blend-mode:overlay; pointer-events:none;"></div>
+    </section>
+    <section class="section" id="learn" style="display:none; position:relative; padding:48px 0; min-height:420px;">
+      <!-- Add these background layers to match hero gradient -->
+      <div style="position:absolute; inset:0; background: linear-gradient(120deg, #fdbbd1 0%, #b2fafa 100%); z-index:1; filter: saturate(1.02); pointer-events:none;"></div>
+      <div style="position:absolute; inset:0; background: radial-gradient(800px 400px at 10% 30%, rgba(255,255,255,0.04), transparent 20%), radial-gradient(700px 350px at 90% 70%, rgba(0,0,0,0.06), transparent 20%); z-index:1; mix-blend-mode:overlay; pointer-events:none;"></div>
+
+      <div class="container" style="position:relative; z-index:2; color:var(--color-white);">
+        <!-- Update text colors for better contrast -->
+        <h2 style="color:var(--color-white)">Understanding Hair Porosity</h2>
+        <div style="margin-bottom:18px; padding:10px 8px; border-radius:10px; background:transparent; border:none;">
+          <p class="muted" style="margin:0; font-weight:700; color:var(--color-white)">Select a hair type below to learn more.</p>
+        </div>
+        <style>
+          /* photos for learn cards */
+          .porosity-photo { width:100%; max-width:220px; height:140px; margin:0 auto 12px; display:block; border-radius:12px; object-fit:cover; box-shadow:0 6px 18px rgba(0,0,0,0.08); }
+          .porosity-figure { display:flex; align-items:center; justify-content:center; }
+        </style>
+        <div style="display:flex; justify-content:flex-end; margin-bottom:12px">
+          <button id="proceedToTest" class="btn btn-primary" style="font-weight:800">Proceed to Porosity Test</button>
+        </div>
+
+        <div class="grid-3" style="margin-top:16px">
+          <div class="card">
+            <div class="porosity-figure">
+              <img class="porosity-photo" src="low.jpeg" alt="Low porosity hair example - smooth strands" />
+            </div>
+            <span class="chip low"><span class="tag"></span> Low Porosity</span>
+            <h3 style="margin:12px 0 8px; color:var(--text)">Low porosity</h3>
+            <p class="muted">Cuticles lay flat, moisture resistant</p>
+            <div style="margin-top:12px">
+              <button class="btn btn-ghost learn-btn" data-type="low" aria-haspopup="dialog">Learn more</button>
+            </div>
+          </div>
+          <div class="card">
+            <div class="porosity-figure">
+              <img class="porosity-photo" src="normal.jpeg" alt="Normal porosity hair example - balanced strands" />
+            </div>
+            <span class="chip normal"><span class="tag"></span> Normal Porosity</span>
+            <h3 style="margin:12px 0 8px; color:var(--text)">Normal porosity</h3>
+            <p class="muted">Balanced moisture absorption and retention</p>
+            <div style="margin-top:12px">
+              <button class="btn btn-ghost learn-btn" data-type="normal" aria-haspopup="dialog">Learn more</button>
+            </div>background: linear
+          </div>
+          <div class="card">
+            <div class="porosity-figure">
+              <img class="porosity-photo" src="high.jpeg" alt="High porosity hair example - raised/rough strands" />
+            </div>
+            <span class="chip high"><span class="tag"></span> High Porosity</span>
+            <h3 style="margin:12px 0 8px; color:var(--text)">High porosity</h3>
+            <p class="muted">Absorbs moisture quickly, needs more care</p>
+            <div style="margin-top:12px">
+              <button class="btn btn-ghost learn-btn" data-type="high" aria-haspopup="dialog">Learn more</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="test" style="display:none;">
+      <div class="container">
+  <h2 style="color:var(--text)">Hair Porosity Test</h2>
+        <p class="muted">Answer a few questions to discover your porosity type.</p>
+        <div class="test-wrap" style="margin-top:12px">
+          <div class="panel">
+            <div class="muted" id="progressText" aria-live="polite">Question 1 of 5 • 0% Complete</div>
+            <div class="progress" aria-hidden="true" style="margin:10px 0 14px">
+              <div class="bar" id="bar" style="width:0%"></div>
+            </div>
+            <div class="q" id="question">How does your hair feel after washing?</div>
+            <div class="options" id="options"></div>
+            <div class="aux">
+              <button class="btn btn-ghost" id="backBtn" disabled>Back</button>
+              <button class="btn btn-primary" id="nextBtn">Next</button>
+            
+            </div>
+            <div id="postQuizOptions" style="display:none; margin-top:12px; gap:8px; display:flex; flex-wrap:wrap;">
+            
+              <button id="postRetakeBtn" class="btn btn-ghost">Retake Test</button>
+              <button id="floatTestBtn" class="btn btn-ghost">Try Float Test</button>
+            </div>
+          </div>
+
+          <div class="panel" id="resultPanel" aria-live="polite">
+            <h3 style="margin-top:0; color:var(--text)">Your result</h3>
+            <p class="muted" id="resultIntro">Work through the questions to see your porosity type.</p>
+            <div id="resultCard" class="card" style="display:none; margin-top:10px">
+             <!--- <span id="resultChip" class="chip normal"><span class="tag"></span> Normal Porosity</span>-->
+              <h3 id="resultTitle" style="margin:12px 0 8px">Normal porosity</h3>
+              <p id="resultDesc" class="muted">Balanced moisture absorption and retention</p>
+              <a id="productAnalysisBtn" class="btn btn-primary" style="margin-top:12px" href="#" role="button">Product Analysis</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="planner" style="display:none;">
+      <div class="container">
+  <h2 style="color:var(--text)">Personalized Routine Planner</h2>
+        <p class="muted">Customized haircare routines based on your porosity type.</p>
+
+        <div class="tabs" role="tablist" aria-label="Porosity planner tabs">
+          <button class="tab" data-plan="low" aria-controls="planLow" aria-selected="false" role="tab" id="tabLow">Low Porosity Routine</button>
+          <button class="tab active" data-plan="normal" aria-controls="planNormal" aria-selected="true" role="tab" id="tabNormal" style="--tab-accent:var(--green)">Normal Porosity Routine</button>
+          <button class="tab" data-plan="high" aria-controls="planHigh" aria-selected="false" role="tab" id="tabHigh">High Porosity Routine</button>
+        </div>
+
+        <div class="plan" id="planNormal" role="region" aria-labelledby="tabNormal">
+          <div class="panel">
+            <h3 style="margin-top:0; color:var(--text)">Weekly schedule</h3>
+            <div style="overflow-x:auto;">
+            <table style="width:100%; border-collapse:separate; border-spacing:0; margin-top:10px; background:linear-gradient(120deg,#fff 80%,#ffe6f0 100%); border-radius:18px; box-shadow:0 4px 24px rgba(61,220,151,0.10), 0 1.5px 8px rgba(255,79,139,0.08);">
+              <thead>
+                <tr style="background:#f7f7f7;">
+                  <th style="padding:12px; border:none; border-top-left-radius:18px; color:#ff4f8b; font-size:16px;">Day</th>
+                  <th style="padding:12px; border:none; border-top-right-radius:18px; color:#3ddc97; font-size:16px;">Routine</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="background:rgba(255,255,255,0.95);">
+                  <td style="padding:12px; border:none; font-weight:600;">Sunday</td>
+                  <td style="padding:12px; border:none;">Shampoo and condition; Deep condition (bi-weekly)</td>
+                </tr>
+                <tr style="background:#f7f7f7;">
+                  <td style="padding:12px; border:none; font-weight:600;">Monday</td>
+                  <td style="padding:12px; border:none;">Refresh curls/waves</td>
+                </tr>
+                <tr style="background:rgba(255,255,255,0.95);">
+                  <td style="padding:12px; border:none; font-weight:600;">Tuesday</td>
+                  <td style="padding:12px; border:none;">Light styling products</td>
+                </tr>
+                <tr style="background:#f7f7f7;">
+                  <td style="padding:12px; border:none; font-weight:600;">Wednesday</td>
+                  <td style="padding:12px; border:none;">Mid-week co-wash (if needed)</td>
+                </tr>
+                <tr style="background:rgba(255,255,255,0.95);">
+                  <td style="padding:12px; border:none; font-weight:600;">Thursday</td>
+                  <td style="padding:12px; border:none;">Scalp massage with oil</td>
+                </tr>
+                <tr style="background:#f7f7f7;">
+                  <td style="padding:12px; border:none; font-weight:600;">Friday</td>
+                  <td style="padding:12px; border:none;">Protein treatment (monthly)</td>
+                </tr>
+                <tr style="background:rgba(255,255,255,0.95);">
+                  <td style="padding:12px; border-bottom-left-radius:18px; font-weight:600;">Saturday</td>
+                  <td style="padding:12px; border-bottom-right-radius:18px;">Protective style prep</td>
+                </tr>
+              </tbody>
+            </table>
+            </div>
+          </div>
+          <div class="panel">
+            <h3 style="margin-top:0; color:var(--text)">Pro tips</h3>
+            <div class="list" style="margin-top:10px">
+              <div class="list-item"><span class="dot"></span><div>Use warm water to wash</div></div>
+              <div class="list-item"><span class="dot"></span><div>Apply products to wet hair</div></div>
+              <div class="list-item"><span class="dot"></span><div>Adjust routine seasonally</div></div>
+              <div class="list-item"><span class="dot"></span><div>Monitor hair response to products</div></div>
+            </div>
+            <div class="panel" style="margin-top:14px">
+              <h4 style="margin:0 0 8px; color:var(--text)">Monthly plan</h4>
+              <div class="list">
+                <div class="list-item"><span class="dot"></span><div><strong>Week 1:</strong> Regular maintenance</div></div>
+                <div class="list-item"><span class="dot"></span><div><strong>Week 2:</strong> Deep conditioning focus</div></div>
+                <div class="list-item"><span class="dot"></span><div><strong>Week 3:</strong> Use protective styles</div></div>
+                <div class="list-item"><span class="dot"></span><div><strong>Week 4:</strong> Clarifying and reset</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="plan" id="planLow" style="display:none" role="region" aria-labelledby="tabLow" tabindex="-1">
+          <div class="panel">
+            <h3 style="margin-top:0; color:var(--text)">Weekly schedule</h3>
+            <div style="overflow-x:auto;">
+            <table style="width:100%; border-collapse:separate; border-spacing:0; margin-top:10px; background:linear-gradient(120deg,#fff 80%,#ffe6f0 100%); border-radius:18px; box-shadow:0 4px 24px rgba(61,220,151,0.10), 0 1.5px 8px rgba(255,79,139,0.08);">
+              <thead>
+                <tr style="background:#f7f7f7;">
+                  <th style="padding:12px; border:none; border-top-left-radius:18px; color:#ff4f8b; font-size:16px;">Day</th>
+                  <th style="padding:12px; border:none; border-top-right-radius:18px; color:#3ddc97; font-size:16px;">Routine</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="background:rgba(255,255,255,0.95);">
+                  <td style="padding:12px; border:none; font-weight:600;">Sunday</td>
+                  <td style="padding:12px; border:none;">Warm-water shampoo, light conditioner</td>
+                </tr>
+                <tr style="background:#f7f7f7;">
+                  <td style="padding:12px; border:none; font-weight:600;">Monday</td>
+                  <td style="padding:12px; border:none;">Lightweight leave-in refresh</td>
+                </tr>
+                <tr style="background:rgba(255,255,255,0.95);">
+                  <td style="padding:12px; border:none; font-weight:600;">Tuesday</td>
+                  <td style="padding:12px; border:none;">Minimal styling, avoid heavy butters</td>
+                </tr>
+                <tr style="background:#f7f7f7;">
+                  <td style="padding:12px; border:none; font-weight:600;">Wednesday</td>
+                  <td style="padding:12px; border:none;">Co-wash if needed</td>
+                </tr>
+                <tr style="background:rgba(255,255,255,0.95);">
+                  <td style="padding:12px; border:none; font-weight:600;">Thursday</td>
+                  <td style="padding:12px; border:none;">Scalp massage, steam for 5–10 min</td>
+                </tr>
+                <tr style="background:#f7f7f7;">
+                  <td style="padding:12px; border:none; font-weight:600;">Friday</td>
+                  <td style="padding:12px; border:none;">Clarify (monthly)</td>
+                </tr>
+                <tr style="background:rgba(255,255,255,0.95);">
+                  <td style="padding:12px; border-bottom-left-radius:18px; font-weight:600;">Saturday</td>
+                  <td style="padding:12px; border-bottom-right-radius:18px;">Protective style light hold</td>
+                </tr>
+              </tbody>
+            </table>
+            </div>
+          </div>
+          <div class="panel">
+            <h3 style="margin-top:0; color:var(--text)">Pro tips</h3>
+            <div class="list" style="margin-top:10px">
+              <div class="list-item"><span class="dot"></span><div>Use heat caps/steam to help absorption</div></div>
+              <div class="list-item"><span class="dot"></span><div>Prefer liquids/milks over creams</div></div>
+              <div class="list-item"><span class="dot"></span><div>Avoid buildup; clarify regularly</div></div>
+              <div class="list-item"><span class="dot"></span><div>Avoid over application of products </div></div>
+            </div>
+            <div class="panel" style="margin-top:14px">
+              <h4 style="margin:0 0 8px; color:var(--text)">Monthly plan</h4>
+              <div class="list">
+                <div class="list-item"><span class="dot"></span><div><strong>Week 1:</strong> Clarify and deep cleanse</div></div>
+                <div class="list-item"><span class="dot"></span><div><strong>Week 2:</strong> Steam/heat cap with conditioner</div></div>
+                <div class="list-item"><span class="dot"></span><div><strong>Week 3:</strong> Protein treatment (light)</div></div>
+                <div class="list-item"><span class="dot"></span><div><strong>Week 4:</strong> Scalp massage and lightweight oils</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="plan" id="planHigh" style="display:none" role="region" aria-labelledby="tabHigh" tabindex="-1">
+          <div class="panel">
+            <h3 style="margin-top:0">Weekly schedule</h3>
+            <div style="overflow-x:auto;">
+            <table style="width:100%; border-collapse:separate; border-spacing:0; margin-top:10px; background:linear-gradient(120deg,#fff 80%,#ffe6f0 100%); border-radius:18px; box-shadow:0 4px 24px rgba(61,220,151,0.10), 0 1.5px 8px rgba(255,79,139,0.08);">
+              <thead>
+                <tr style="background:#f7f7f7;">
+                  <th style="padding:12px; border:none; border-top-left-radius:18px; color:#ff4f8b; font-size:16px;">Day</th>
+                  <th style="padding:12px; border:none; border-top-right-radius:18px; color:#3ddc97; font-size:16px;">Routine</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="background:rgba(255,255,255,0.95);">
+                  <td style="padding:12px; border:none; font-weight:600;">Sunday</td>
+                  <td style="padding:12px; border:none;">Gentle shampoo, rich conditioner</td>
+                </tr>
+                <tr style="background:#f7f7f7;">
+                  <td style="padding:12px; border:none; font-weight:600;">Monday</td>
+                  <td style="padding:12px; border:none;">Leave-in + light oil to seal</td>
+                </tr>
+                <tr style="background:rgba(255,255,255,0.95);">
+                  <td style="padding:12px; border:none; font-weight:600;">Tuesday</td>
+                  <td style="padding:12px; border:none;">Cream styler, avoid high heat</td>
+                </tr>
+                <tr style="background:#f7f7f7;">
+                  <td style="padding:12px; border:none; font-weight:600;">Wednesday</td>
+                  <td style="padding:12px; border:none;">Mid-week moisture refresh</td>
+                </tr>
+                <tr style="background:rgba(255,255,255,0.95);">
+                  <td style="padding:12px; border:none; font-weight:600;">Thursday</td>
+                  <td style="padding:12px; border:none;">Scalp massage, seal ends</td>
+                </tr>
+                <tr style="background:#f7f7f7;">
+                  <td style="padding:12px; border:none; font-weight:600;">Friday</td>
+                  <td style="padding:12px; border:none;">Protein mask (bi-weekly)</td>
+                </tr>
+                <tr style="background:rgba(255,255,255,0.95);">
+                  <td style="padding:12px; border-bottom-left-radius:18px; font-weight:600;">Saturday</td>
+                  <td style="padding:12px; border-bottom-right-radius:18px;">Protective style, low manipulation</td>
+                </tr>
+              </tbody>
+            </table>
+            </div>
+          </div>
+          <div class="panel">
+            <h3 style="margin-top:0">Pro tips</h3>
+            <div class="list" style="margin-top:10px">
+              <div class="list-item"><span class="dot"></span><div>Seal moisture with oils</div></div>
+              <div class="list-item"><span class="dot"></span><div>Dry hair gently</div></div>
+              <div class="list-item"><span class="dot"></span><div>Protect from UV/heat; minimize dye/bleach</div></div>
+              <div class="list-item"><span class="dot"></span><div>Trim damaged ends regularly</div></div>
+            </div>
+            <div class="panel" style="margin-top:14px">
+              <h4 style="margin:0 0 8px">Monthly plan</h4>
+              <div class="list">
+                <div class="list-item"><span class="dot"></span><div><strong>Week 1:</strong> Intense moisture and sealing</div></div>
+                <div class="list-item"><span class="dot"></span><div><strong>Week 2:</strong> Protein mask or treatment</div></div>
+                <div class="list-item"><span class="dot"></span><div><strong>Week 3:</strong> Deep conditioning and oil blend</div></div>
+                <div class="list-item"><span class="dot"></span><div><strong>Week 4:</strong> Clarifying and trim ends</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="remedies" style="display:none;">
+      <div class="container">
+        <h2 style="color:var(--text)">Home Remedies</h2>
+        <p class="muted">Natural solutions for common hair concerns.</p>
+
+        <div class="tabs" role="tablist" aria-label="Remedy tabs">
+          <button class="tab active" data-remedy="hairfall" aria-controls="remedyHairfall" aria-selected="true" role="tab" id="tabHairfall">Hairfall</button>
+          <button class="tab" data-remedy="dandruff" aria-controls="remedyDandruff" aria-selected="false" role="tab" id="tabDandruff">Dandruff</button>
+        </div>
+
+<div class="remedy-content" id="remedyHairfall" role="region" aria-labelledby="tabHairfall" tabindex="-1">
+  <div class="panel">
+    <h3 style="margin-top:0; color:var(--text)">Hairfall Solutions</h3>
+    <div class="gallery">
+  <div class="item"><img src="Image 4.jpeg" alt=""></div>
+  <div class="item"><img src="Image 1.jpeg" alt=""></div>
+  <div class="item"><img src="Image 6.jpeg" alt=""></div>
+  <div class="item"><img src="Image 3.jpeg" alt=""></div>
+  <div class="item"><img src="Image 2.jpeg" alt=""></div>
+  <div class="item"><img src="Image 5.jpeg" alt=""></div>
+       </div>
+    </div>
+  </div>
+
+        <div class="remedy-content" id="remedyDandruff" style="display:none;" role="region" aria-labelledby="tabDandruff" tabindex="-1">
+          <div class="panel">
+            <h3 style="margin-top:0; color:var(--text)">Dandruff Solutions</h3>
+            <div class="gallery" id="dandruffGallery">
+                <img src="Image E.jpeg" alt="Remedy Placeholder A">
+                <img src="Image B.jpeg" alt="Remedy Placeholder B">
+                <img src="Image C.jpeg" alt="Remedy Placeholder C">
+                <img src="Image D.jpeg" alt="Remedy Placeholder D">
+                <img src="Image F.jpeg" alt="Remedy Placeholder E">
+                <img src="Image A.jpeg" alt="Remedy Placeholder F">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="porosityModal" role="dialog" aria-modal="true" aria-hidden="true" style="display:none; position:fixed; inset:0; align-items:center; justify-content:center; z-index:120;">
+    <div id="porosityBackdrop" style="position:absolute; inset:0; background:rgba(11,18,68,0.6); backdrop-filter: blur(4px);"></div>
+    <div role="document" id="porosityDialog" style="position:relative; width:min(780px,92%); background:var(--card); border-radius:12px; padding:20px; box-shadow:0 24px 60px rgba(11,18,68,0.4); z-index:121;">
+      <button id="modalClose" style="position:absolute; right:12px; top:12px; border:none; background:transparent; font-size:18px;">✕</button>
+      <h3 id="modalTitle" style="margin-top:0; color:var(--text)"></h3>
+      <p id="modalBody" class="muted"></p>
+      <div id="modalList" style="margin-top:12px"></div>
+    </div>
+  </div>
+  <footer style="margin: top 10px;;">
+    <div class="container">© <span id="year"></span> HairCare Hub • Built for you</div>
+  </footer>
+  
+  
+ 
+<!-- FLOAT TEST MODAL (put this just before <script src="script.js" defer></script>
+</body>) -->
+<div id="floatTestModal" class="modal" role="dialog" aria-hidden="true">
+  <div class="modal-backdrop" id="floatModalBackdrop"></div>
+
+  <div class="modal-content" role="document" id="floatModalContent" tabindex="-1">
+    <img src="float_test.webp" alt="Float Test Illustration" style="width:100%; max-width:300px; height:auto; margin-bottom:12px;" />
+    <p>Select what happened to your hair strand:</p>
+
+    <button class="float-btn" data-result="low" id="floatLow">Floated (Low Porosity)</button>
+    <button class="float-btn" data-result="normal" id="floatNormal">Hovered (Normal Porosity)</button>
+    <button class="float-btn" data-result="high" id="floatHigh">Sank (High Porosity)</button>
+
+    <div style="margin-top:12px;">
+      <button class="close-btn" id="floatClose">Close</button>
+    </div>
+  </div>
+</div>
+   <script src="scriptex.js" defer></script>
+
+</body>
+</html>
